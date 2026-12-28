@@ -1,0 +1,12 @@
+view.c
+text.c
+panel.c
+menu.c
+asset_night0_zx7.asm
+asset_frame0_zx7.asm
+asset_night1_zx7.asm
+asset_frame1_zx7.asm
+asset_night2_zx7.asm
+asset_frame2_zx7.asm
+asset_back_bin.asm
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
