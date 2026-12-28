@@ -8,6 +8,16 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 You need the original game as `FRED.TAP`. The program reads its levels, texts and pictures from that file, and has none of them itself. You must own the original or be allowed to use it.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Fred Enhancer](https://spun.nextbestnetwork.com/catalogue/hunnq9). On a Next with SPUN:
+
+```
+.spun get hunnq9
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/hunnq9/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/fred](https://www.stalepixels.com/dev/spooge/fred/).
+
 ## Play
 
 Put `Fred.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `FRED.TAP` is not in the same folder, the program downloads it once, over WiFi.
